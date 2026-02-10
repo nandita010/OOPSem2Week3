@@ -1,0 +1,13 @@
+package ie.atu.week1.sem2week3.service;
+
+import org.springframework.stereotype.Service;
+
+@Service //so springboot is aware of the service
+public class CalculatorService {
+    public int add(int a, int b){
+        return a + b;
+    }
+    public int divide(int a, int b){
+        return a / b;
+    }
+}
