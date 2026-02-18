@@ -19,7 +19,7 @@ public class CalculatorController {//when this class is constructed we would nee
     @GetMapping(" /add")
     public ResponseEntity<Integer> add(@RequestParam int a, @RequestParam int b) {
         int result = calculatorService.add(a, b);
-        return ResponseEntity.ok(result);
+        return ResponseEntity.ok(result); //passes calculations to service layer
     }
 
     @GetMapping(" /divide")
